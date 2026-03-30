@@ -1,0 +1,13 @@
+[package]
+name = "qview_types"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bitcode = { workspace = true }
+iceoryx2 = { workspace = true }
+iceoryx2-bb-container = { workspace = true }
+q-common = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+strum_macros = { workspace = true }
+strum = { workspace = true }

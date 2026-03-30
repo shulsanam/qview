@@ -1,0 +1,25 @@
+[package]
+name = "mocks"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { workspace = true, features = ["derive"] }
+crossbeam = { workspace = true }
+ctrlc = { workspace = true, features = ["termination"] }
+iceoryx2 = { workspace = true }
+indicatif = { workspace = true }
+mimalloc = { workspace = true }
+opencv = { workspace = true, features = ["clang-runtime", "imgcodecs"] }
+q-common = { workspace = true }
+qview_types = { workspace = true }
+rust-ini = { workspace = true }
+
+[[bin]]
+name = "telemock"
+path = "src/telemock.rs"
+
+[[bin]]
+name = "vidmock"
+path = "src/vidmock.rs"
+

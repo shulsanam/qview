@@ -1,0 +1,25 @@
+{
+  "receiver_config": {
+    "node_name": "qview",
+    "services": [
+      {
+        "service_name": "Camera/VideoFeed*", 
+        "enabled": true,
+        "data_type": "Frame",
+        "dynamic_discovery": true,
+        "retry_interval_seconds": 1
+      }
+    ]
+  },
+  "viewer_config": {
+    "app_name": "QView",
+    "connection_type": "Native",
+    "web_port": 8080,
+    "group_by_stream": false,
+    "max_frames_per_stream": 1,
+    "batch_window_ms": 100
+  },
+  "log_level": "debug",
+  "buffer_capacity": 50
+}
+

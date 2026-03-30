@@ -1,0 +1,30 @@
+[package]
+name = "qview"
+version = "0.1.0"
+edition = "2021"
+authors = ["Anshul Sanamvenkata <anshul@specter.co>"]
+
+
+[dependencies]
+clap = { workspace = true, features = ["derive"] }
+ctrlc = { workspace = true, features = ["termination"] }
+derivative = { workspace = true }
+derive-new = { workspace = true }
+hashbrown = { workspace = true }
+iceoryx2 = { workspace = true }
+mimalloc = { workspace = true }
+nix = { workspace = true, features = ["mman"] }
+q-common = { workspace = true }
+qview_types = { workspace = true }
+regex = { workspace = true }
+rerun = { workspace = true, features = ["glam", "image", "nasm", "sdk", "server"] }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+spdlog-rs = { workspace = true, features = ["flexible-string", "source-location"] }
+axum = { workspace = true, features = ["macros", "json"] }
+tokio = { workspace = true, features = ["full"] }
+dashmap = { workspace = true }
+uuid = { workspace = true, features = ["serde", "v4"] }
+reqwest = { workspace = true, features = ["json", "blocking"] } 
+once_cell = { workspace = true }
+strum_macros.workspace = true
